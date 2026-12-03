@@ -1,4 +1,4 @@
-## Hi 👋 I'm Sanjana Ramaswamy
+## Hi 👋 I'm Sanjana R
 
 ## 💻 About Me
 
